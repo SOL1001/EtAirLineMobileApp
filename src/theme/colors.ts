@@ -1,0 +1,25 @@
+export const colors = {
+  primary: '#08a36e',
+  primaryDark: '#067a53',
+  primarySoft: '#E6F7F0',
+  secondary: '#0B6B4A',
+  accent: '#08a36e',
+  accentSoft: '#D8F3E8',
+  background: '#FFFFFF',
+  card: '#FFFFFF',
+  text: '#1A1A1A',
+  textSecondary: '#666666',
+  textMuted: '#999999',
+  border: '#E5E5E5',
+  success: '#08a36e',
+  successSoft: '#E6F7F0',
+  error: '#D64545',
+  errorSoft: '#FDECEC',
+  warning: '#D97706',
+  warningSoft: '#FEF3C7',
+  white: '#FFFFFF',
+  black: '#000000',
+  overlay: 'rgba(8, 163, 110, 0.28)',
+} as const;
+
+export type ColorName = keyof typeof colors;
